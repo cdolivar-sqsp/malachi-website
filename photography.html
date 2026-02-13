@@ -1,136 +1,103 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-  <title>Portfolio Website</title>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography | Malachi Patton</title>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+        .photo-grid img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 4px;
+            transition: transform 0.3s ease;
+        }
+        .photo-grid img:hover {
+            transform: scale(1.02);
+            cursor: pointer;
+        }
+    </style>
 </head>
-
 <body>
+    <nav class="w3-top">
+        <div class="w3-bar w3-black w3-wide w3-padding w3-card">
+            <a href="index.html" class="w3-bar-item w3-button"><b>MP</b> Creativity</a>
+            <div class="w3-right w3-hide-small">
+                <a href="design.html" class="w3-bar-item w3-button">Design</a>
+                <a href="advertising.html" class="w3-bar-item w3-button">Advertising</a>
+                <a href="packaging.html" class="w3-bar-item w3-button">Packaging</a>
+                <a href="photography.html" class="w3-bar-item w3-button">Photography</a>
+                <a href="about.html" class="w3-bar-item w3-button">About</a>
+            </div>
+        </div>
+    </nav>
 
+    <header class="w3-container w3-padding-64 w3-center w3-light-grey">
+        <h1 class="w3-jumbo"><b>Photography</b></h1>
+        <p>Capturing moments, light, and perspective.</p>
+    </header>
 
-  <div class="w3-top">
-    <div class="w3-bar w3-black w3-wide w3-padding w3-card">
-      <a href="#home" class="w3-bar-item w3-button"><b>MP</b> Creativity</a>
+    <section class="w3-container w3-padding-32">
+        <div class="photo-grid">
+            <img src="WTC.jpg" alt="WTC" loading="lazy">
+            <img src="Amir%20blur.jpg" alt="Amir blur" loading="lazy">
+            <img src="bottle.jpg" alt="bottle" loading="lazy">
+            <img src="Lau.jpg" alt="Lau" loading="lazy">
+            <img src="think%20different%201.jpg" alt="think different" loading="lazy">
+            <img src="timesq.jpg" alt="timesq" loading="lazy">
+            <img src="Dunk%201.jpg" alt="dunk 1" loading="lazy">
+            <img src="lights.jpg" alt="lights" loading="lazy">
+            <img src="DSC09258.jpg" alt="DSC09258" loading="lazy">
+            <img src="Nat.jpg" alt="Nat" loading="lazy">
+            <img src="Ceaser.jpg" alt="Ceaser" loading="lazy">
+            <img src="IMG_9305.jpg" alt="IMG_9305" loading="lazy">
+            <img src="dress.jpg" alt="dress" loading="lazy">
+            <img src="dance.jpg" alt="dance" loading="lazy">
+            <img src="Ant.jpg" alt="Ant" loading="lazy">
+            <img src="food.jpg" alt="food" loading="lazy">
+            <img src="Dunk%202.jpg" alt="dunk 2" loading="lazy">
+            <img src="IMG_9300.jpg" alt="IMG_9300" loading="lazy">
+            <img src="DSC09538.jpg" alt="DSC09538" loading="lazy">
+            <img src="DSC09853.jpg" alt="DSC09853" loading="lazy">
+            <img src="leaf.jpg" alt="leaf" loading="lazy">
+            <img src="pole.jpg" alt="pole" loading="lazy">
+            <img src="DSC08158.jpg" alt="DSC08158" loading="lazy">
+            <img src="B5.jpg" alt="B5" loading="lazy">
+            <img src="RP.jpg" alt="rp" loading="lazy">
+            <img src="Sea.jpg" alt="sea" loading="lazy">
+            <img src="IMG_9271.jpg" alt="IMG_9271" loading="lazy">
+            <img src="IMG_0066.jpg" alt="IMG_0066" loading="lazy">
+            <img src="IMG_0067.jpg" alt="IMG_0067" loading="lazy">
+            <img src="APC_0068.jpg" alt="APC_0068" loading="lazy">
+            <img src="IMG_0198.jpg" alt="IMG_0198" loading="lazy">
+            <img src="DSC08739.jpg" alt="DSC08739" loading="lazy">
+            <img src="Brooklyn%20Bridge.jpg" alt="Brooklyn Bridge" loading="lazy">
+            <img src="Lab12%20d2.jpg" alt="Lab12 d2" loading="lazy">
+            <img src="sunset%202.jpg" alt="sunset 2" loading="lazy">
+            <img src="Purple.jpg" alt="purple" loading="lazy">
+            <img src="glass.jpg" alt="glass" loading="lazy">
+            <img src="view.jpg" alt="view" loading="lazy">
+            <img src="B&W%20Bridge.jpg" alt="B&W Bridge" loading="lazy">
+            <img src="Blue%20Bridge.jpg" alt="Blue Bridge" loading="lazy">
+            <img src="sunset.jpg" alt="sunset" loading="lazy">
+            <img src="Egg%201.jpg" alt="egg 1" loading="lazy">
+            <img src="egg%203.jpg" alt="egg 3" loading="lazy">
+            <img src="egg%206.jpg" alt="egg 6" loading="lazy">
+            <img src="DSC08204.jpg" alt="DSC08204" loading="lazy">
+            <img src="DSC00080.jpg" alt="DSC00080" loading="lazy">
+        </div>
+    </section>
 
-      <div class="w3-right w3-hide-small">
-        <a href="/index.html" class="w3-bar-item w3-button">Projects</a>
-        <a href="#photography" class="w3-bar-item w3-button">Photography</a>
-        <a href="/index.html/#about" class="w3-bar-item w3-button">Abouts</a>
-        <a href="/index.html/#contact" class="w3-bar-item w3-button">Contact</a>
-      </div>
-    </div>
-  </div>
-
-
-  <header class="w3-display-container w3-content w3-wide" style="max-width:1500px;" id="home">
-    <img class="w3-image" src="https://wallpapercave.com/wp/wp3102516.jpg" alt="Architecture" width="1500" height="800">
-    <div class="w3-display-middle w3-margin-top w3-center">
-      <h1 class="w3-xxlarge w3-text-white"><span class="w3-padding w3-black w3-opacity-min"><b>MP</b></span> <span
-          class="w3-hide-small w3-text-light-grey">Creativity</span></h1>
-    </div>
-  </header>
-
-  <!-- Page content -->
-  <div class="w3-content w3-padding" style="max-width:1564px">
-
-    <!-- Photography Section -->
-    <div class="w3-container w3-padding-32" id="photography">
-      <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16"><span
-          class="w3-padding w3-black w3-opacity-min"><b>Photography</b></span></h3>
-    </div>
-
-  </div>
-  <div class="w3-row-padding">
-    <div class="w3-col l3 m6 w3-margin-bottom">
-      <div class="w3-display-container">
-        <div class="w3-display-topleft  w3-padding"></div>
-        <a href="WTC.jpg"><img src="WTC.jpg" alt="WTC" style="width:100%">
-      </div>
-    </div>
-
-    <div class="w3-col l3 m6 w3-margin-bottom">
-      <div class="w3-display-container">
-        <div class="w3-display-topleft  w3-padding"></div>
-        <a href="train.jpg"><img src="train.jpg" alt="train" style="width:100%">
-      </div>
-    </div>
-
-    <div class="w3-col l3 m6 w3-margin-bottom">
-      <div class="w3-display-container">
-        <div class="w3-display-topleft  w3-padding"></div>
-        <a href="Amir blur.jpg"><img src="Amir blur.jpg" alt="Amir blur" style="width:100%">
-
-
-      </div>
-    </div>
-
-    <div class="w3-col l3 m6 w3-margin-bottom">
-      <div class="w3-display-container">
-        <div class="w3-display-topleft  w3-padding"></div>
-        <a href="bottle.jpg"><img src="bottle.jpg" alt="bottle" style="width:100%">
-
-
-      </div>
-    </div>
-
-    <div class="w3-col l3 m6 w3-margin-bottom">
-      <div class="w3-display-container">
-        <div class="w3-display-topleft  w3-padding"></div>
-        <a href="Nat.jpg"><img src="Nat.jpg" alt="Nat" style="width:100%">
-
-
-      </div>
-    </div>
-
-    <div class="w3-col l3 m6 w3-margin-bottom">
-      <div class="w3-display-container">
-        <div class="w3-display-topleft  w3-padding"></div>
-        <a href="Ceaser.jpg"><img src="Ceaser.jpg" alt="Ceaser" style="width:100%">
-
-
-      </div>
-    </div>
-
-    <div class="w3-col l3 m6 w3-margin-bottom">
-      <div class="w3-display-container">
-        <div class="w3-display-topleft  w3-padding"></div>
-        <a href="jump.jpg"><img src="jump.jpg" alt="jump" style="width:100%">
-
-
-      </div>
-    </div>
-
-    <div class="w3-col l3 m6 w3-margin-bottom">
-      <div class="w3-display-container">
-        <div class="w3-display-topleft  w3-padding"></div>
-        <a href="leaf.jpg"><img src="leaf.jpg" alt="leaf" style="width:100%">
-
-
-      </div>
-    </div>
-
-    <div class="w3-col l3 m6 w3-margin-bottom">
-      <div class="w3-display-container">
-        <div class="w3-display-topleft  w3-padding"></div>
-        <a href="pole.jpg"><img src="pole.jpg" alt="pole" style="width:100%">
-
-
-      </div>
-    </div>
-
-    <div class="w3-col l3 m6 w3-margin-bottom">
-      <div class="w3-display-container">
-        <div class="w3-display-topleft  w3-padding"></div>
-        <a href="Brooklyn Bridge.jpg"><img src="Brooklyn Bridge.jpg" alt="Brooklyn Bridge" style="width:100%">
-
-
-      </div>
-    </div>
-
-    
+    <footer class="w3-center w3-black w3-padding-16">
+        <p>&copy; Malachi Patton Portfolio. All rights reserved.</p>
+    </footer>
 </body>
-
 </html>
