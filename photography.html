@@ -7,23 +7,62 @@
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="style.css">
     <style>
-        .photo-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 15px;
-            padding: 20px;
+        body {
+          font-family: 'Inter', sans-serif;
+          background-image: url("Flower_background.jpg")
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+          background-attachment: fixed;
+          color: #111;
         }
-        .photo-grid img {
-            width: 100%;
-            height: 300px;
-            object-fit: cover;
-            border-radius: 4px;
-            transition: transform 0.3s ease;
+
+        .photo-grid-row {
+          column-count: 4;
+          column-gap: 20px;
+          margin-top: 30px;
+          padding-left: 20px;
+          padding-right: 20px;
         }
-        .photo-grid img:hover {
-            transform: scale(1.02);
-            cursor: pointer;
+
+        @media (max-width: 1200px) {
+          .photo-grid-row {
+            column-count: 3;
+          }
         }
+
+        @media (max-width: 900px) {
+          .photo-grid-row {
+            column-count: 2;
+          }
+        }
+
+        @media (max-width: 600px) {
+          .photo-grid-row {
+            column-count: 1;
+          }
+        }
+
+
+        .photo-grid-row a {
+          display: block;
+          margin-bottom: 20px;
+          break-inside: avoid;
+        }
+
+        .photo-grid-row img {
+          width: 100%;
+          border-radius: 6px;
+          display: block;
+          box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+          transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .photo-grid-row img:hover {
+          transform: scale(1.02);
+          box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+        }
+
     </style>
 </head>
 <body>
@@ -42,57 +81,56 @@
 
     <header class="w3-container w3-padding-64 w3-center w3-light-grey">
         <h1 class="w3-jumbo"><b>Photography</b></h1>
-        <p>Capturing moments, light, and perspective.</p>
     </header>
 
     <section class="w3-container w3-padding-32">
-        <div class="photo-grid">
-            <img src="WTC.jpg" alt="WTC" loading="lazy">
-            <img src="Amir%20blur.jpg" alt="Amir blur" loading="lazy">
-            <img src="bottle.jpg" alt="bottle" loading="lazy">
-            <img src="Lau.jpg" alt="Lau" loading="lazy">
-            <img src="think%20different%201.jpg" alt="think different" loading="lazy">
-            <img src="timesq.jpg" alt="timesq" loading="lazy">
-            <img src="Dunk%201.jpg" alt="dunk 1" loading="lazy">
-            <img src="lights.jpg" alt="lights" loading="lazy">
-            <img src="DSC09258.jpg" alt="DSC09258" loading="lazy">
-            <img src="Nat.jpg" alt="Nat" loading="lazy">
-            <img src="Ceaser.jpg" alt="Ceaser" loading="lazy">
-            <img src="IMG_9305.jpg" alt="IMG_9305" loading="lazy">
-            <img src="dress.jpg" alt="dress" loading="lazy">
-            <img src="dance.jpg" alt="dance" loading="lazy">
-            <img src="Ant.jpg" alt="Ant" loading="lazy">
-            <img src="food.jpg" alt="food" loading="lazy">
-            <img src="Dunk%202.jpg" alt="dunk 2" loading="lazy">
-            <img src="IMG_9300.jpg" alt="IMG_9300" loading="lazy">
-            <img src="DSC09538.jpg" alt="DSC09538" loading="lazy">
-            <img src="DSC09853.jpg" alt="DSC09853" loading="lazy">
-            <img src="leaf.jpg" alt="leaf" loading="lazy">
-            <img src="pole.jpg" alt="pole" loading="lazy">
-            <img src="DSC08158.jpg" alt="DSC08158" loading="lazy">
-            <img src="B5.jpg" alt="B5" loading="lazy">
-            <img src="RP.jpg" alt="rp" loading="lazy">
-            <img src="Sea.jpg" alt="sea" loading="lazy">
-            <img src="IMG_9271.jpg" alt="IMG_9271" loading="lazy">
-            <img src="IMG_0066.jpg" alt="IMG_0066" loading="lazy">
-            <img src="IMG_0067.jpg" alt="IMG_0067" loading="lazy">
-            <img src="APC_0068.jpg" alt="APC_0068" loading="lazy">
-            <img src="IMG_0198.jpg" alt="IMG_0198" loading="lazy">
-            <img src="DSC08739.jpg" alt="DSC08739" loading="lazy">
-            <img src="Brooklyn%20Bridge.jpg" alt="Brooklyn Bridge" loading="lazy">
-            <img src="Lab12%20d2.jpg" alt="Lab12 d2" loading="lazy">
-            <img src="sunset%202.jpg" alt="sunset 2" loading="lazy">
-            <img src="Purple.jpg" alt="purple" loading="lazy">
-            <img src="glass.jpg" alt="glass" loading="lazy">
-            <img src="view.jpg" alt="view" loading="lazy">
-            <img src="B&W%20Bridge.jpg" alt="B&W Bridge" loading="lazy">
-            <img src="Blue%20Bridge.jpg" alt="Blue Bridge" loading="lazy">
-            <img src="sunset.jpg" alt="sunset" loading="lazy">
-            <img src="Egg%201.jpg" alt="egg 1" loading="lazy">
-            <img src="egg%203.jpg" alt="egg 3" loading="lazy">
-            <img src="egg%206.jpg" alt="egg 6" loading="lazy">
-            <img src="DSC08204.jpg" alt="DSC08204" loading="lazy">
-            <img src="DSC00080.jpg" alt="DSC00080" loading="lazy">
+        <div class="photo-grid-row">
+          <a href="WTC.jpg"><img src="WTC.jpg" alt="WTC" loading="lazy" /></a>
+          <a href="Amir blur.jpg"><img src="Amir blur.jpg" alt="Amir blur" loading="lazy" /></a>
+          <a href="bottle.jpg"><img src="bottle.jpg" alt="bottle" loading="lazy" /></a>
+          <a href="Lau.jpg"><img src="Lau.jpg" alt="Lau" loading="lazy" /></a>
+          <a href="think different 1.jpg"><img src="think different 1.jpg" alt="think different 1" loading="lazy" /></a>
+          <a href="timesq.jpg"><img src="timesq.jpg" alt="timesq" loading="lazy" /></a>
+          <a href="Dunk 1.jpg"><img src="Dunk 1.jpg" alt="dunk 1" loading="lazy" /></a>
+          <a href="lights.jpg"><img src="lights.jpg" alt="lights" loading="lazy" /></a>
+          <a href="DSC09258.jpg"><img src="DSC09258.jpg" alt="DSC09258" loading="lazy" /></a>
+          <a href="Nat.jpg"><img src="Nat.jpg" alt="Nat" loading="lazy" /></a>
+          <a href="Ceaser.jpg"><img src="Ceaser.jpg" alt="Ceaser" loading="lazy" /></a>
+          <a href="IMG_9305.jpg"><img src="IMG_9305.jpg" alt="IMG_9305" loading="lazy" /></a>
+          <a href="dress.jpg"><img src="dress.jpg" alt="dress" loading="lazy" /></a>
+          <a href="dance.jpg"><img src="dance.jpg" alt="dance" loading="lazy" /></a>
+          <a href="Ant.jpg"><img src="Ant.jpg" alt="Ant" loading="lazy" /></a>
+          <a href="food.jpg"><img src="food.jpg" alt="food" loading="lazy" /></a>
+          <a href="Dunk 2.jpg"><img src="Dunk 2.jpg" alt="dunk 2" loading="lazy" /></a>
+          <a href="IMG_9300.jpg"><img src="IMG_9300.jpg" alt="IMG_9300" loading="lazy" /></a>
+          <a href="DSC09538.jpg"><img src="DSC09538.jpg" alt="DSC09538" loading="lazy" /></a>
+          <a href="DSC09853.jpg"><img src="DSC09853.jpg" alt="DSC09853" loading="lazy" /></a>
+          <a href="leaf.jpg"><img src="leaf.jpg" alt="leaf" loading="lazy" /></a>
+          <a href="pole.jpg"><img src="pole.jpg" alt="pole" loading="lazy" /></a>
+          <a href="DSC08158.jpg"><img src="DSC08158.jpg" alt="DSC08158" loading="lazy" /></a>
+          <a href="B5.jpg"><img src="B5.jpg" alt="B5" loading="lazy" /></a>
+          <a href="RP.jpg"><img src="RP.jpg" alt="rp" loading="lazy" /></a>
+          <a href="Sea.jpg"><img src="Sea.jpg" alt="sea" loading="lazy" /></a>
+          <a href="IMG_9271.jpg"><img src="IMG_9271.jpg" alt="IMG_9271" loading="lazy" /></a>
+          <a href="IMG_0066.jpg"><img src="IMG_0066.jpg" alt="IMG_0066" loading="lazy" /></a>
+          <a href="IMG_0067.jpg"><img src="IMG_0067.jpg" alt="IMG_0067" loading="lazy" /></a>
+          <a href="APC_0068.jpg"><img src="APC_0068.jpg" alt="APC_0068" loading="lazy" /></a>
+          <a href="IMG_0198.jpg"><img src="IMG_0198.jpg" alt="IMG_0198" loading="lazy" /></a>
+          <a href="DSC08739.jpg"><img src="DSC08739.jpg" alt="DSC08739" loading="lazy" /></a>
+          <a href="Brooklyn Bridge.jpg"><img src="Brooklyn Bridge.jpg" alt="Brooklyn Bridge" loading="lazy" /></a>
+          <a href="Lab12 d2.jpg"><img src="Lab12 d2.jpg" alt="Lab12 d2" loading="lazy" /></a>
+          <a href="sunset 2.jpg"><img src="sunset 2.jpg" alt="sunset 2" loading="lazy" /></a>
+          <a href="Purple.jpg"><img src="Purple.jpg" alt="purple" loading="lazy" /></a>
+          <a href="glass.jpg"><img src="glass.jpg" alt="glass" loading="lazy" /></a>
+          <a href="view.jpg"><img src="view.jpg" alt="view" loading="lazy" /></a>
+          <a href="B&W Bridge.jpg"><img src="B&W Bridge.jpg" alt="B&W Bridge" loading="lazy" /></a>
+          <a href="Blue Bridge.jpg"><img src="Blue Bridge.jpg" alt="Blue Bridge" loading="lazy" /></a>
+          <a href="sunset.jpg"><img src="sunset.jpg" alt="sunset" loading="lazy" /></a>
+          <a href="Egg 1.jpg"><img src="Egg 1.jpg" alt="egg 1" loading="lazy" /></a>
+          <a href="egg 3.jpg"><img src="egg 3.jpg" alt="egg 3" loading="lazy" /></a>
+          <a href="egg 6.jpg"><img src="egg 6.jpg" alt="egg 6" loading="lazy" /></a>
+          <a href="DSC08204.jpg"><img src="DSC08204.jpg" alt="DSC08204" loading="lazy" /></a>
+          <a href="DSC00080.jpg"><img src="DSC00080.jpg" alt="DSC00080" loading="lazy" /></a>
         </div>
     </section>
 

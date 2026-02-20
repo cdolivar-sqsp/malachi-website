@@ -4,23 +4,173 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MP Creativity</title>
-<link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-image: url("https://wallpaperaccess.com/full/17520.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #fff;
+    }
+
+
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      border-top: 6px solid #000;
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+
+    }
+
+    .logo {
+      font-weight: 600;
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+    }
+
+    .nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav a:hover {
+      opacity: 0.6;
+    }
+
+    
+
+    .hero {
+      text-align: center;
+      padding: 140px 20px 100px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      color: #4b98b9;
+    }
+
+    
+
+    .category-grid {
+      max-width: 900px;
+      margin: 0 auto 120px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+      padding: 0 40px;
+    }
+
+    .category-card {
+      border: 1px solid rgb(52, 140, 141,0.08);
+      padding: 80px 20px;
+      text-align: center;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+    }
+
+    .category-card:hover {
+      transform: translateY(+5px);
+      box-shadow: 0 15px 40px rgb(65, 139, 137,0.30);
+    }
+
+    
+
+    .page-header {
+      padding: 100px 60px 40px;
+    }
+
+    .page-header h1 {
+      font-size: 2.2rem;
+    }
+
+    
+
+    .project-grid {
+      max-width: 850px;
+      margin: 20px auto 120px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 0 40px;
+    }
+
+    .project-card {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      padding: 18px 25px;
+      border-radius: 50px;
+      border: 1px solid rgba(0,0,0,0.08);
+      transition: all 0.3s ease;
+      background: #fff;
+    }
+
+    .project-card img {
+      width: 70px;
+      height: 70px;
+      object-fit: cover;
+      border-radius: 18px;
+    }
+
+    .project-card h3 {
+      font-size: 1rem;
+      font-weight: 500;
+    }
+
+    .project-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    
+
+    footer {
+      text-align: center;
+      padding: 60px 0;
+      color: #777;
+    }
+</style>
 
 <body>
 
-<nav class="nav">
-  <div class="logo">MP Creativity</div>
-  <ul>
-    <li><a href="advertising.html">Advertising</a></li>
-    <li><a href="design.html">Design</a></li>
-    <li><a href="packaging.html">Packaging</a></li>
-    <li><a href="photography.html">Photography</a></li>
-    <li><a href="about.html">About</a></li>
-  </ul>
-</nav>
-
+  <nav class="w3-top">
+      <div class="w3-bar w3-black w3-wide w3-padding w3-card">
+          <a href="index.html" class="w3-bar-item w3-button"><b>MP</b> Creativity</a>
+          <div class="w3-right w3-hide-small">
+              <a href="design.html" class="w3-bar-item w3-button">Design</a>
+              <a href="advertising.html" class="w3-bar-item w3-button">Advertising</a>
+              <a href="packaging.html" class="w3-bar-item w3-button">Packaging</a>
+              <a href="photography.html" class="w3-bar-item w3-button">Photography</a>
+              <a href="about.html" class="w3-bar-item w3-button">About</a>
+          </div>
+      </div>
+  </nav>
 <section class="hero">
   <h1>Creative Advertising & Brand Design</h1>
   <p>Concept-driven campaigns, branding systems, and visual storytelling.</p>
